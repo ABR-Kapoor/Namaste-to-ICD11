@@ -1,0 +1,20 @@
+{
+  "settings": {
+    "index": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0
+    }
+  },
+  "mappings": {
+    "properties": {
+      "code": { "type": "keyword" },
+      "display": { "type": "text", "analyzer": "standard" },
+      "definition": { "type": "text", "analyzer": "standard" },
+      "system": { "type": "keyword" },
+      "alternate_spellings": { "type": "text", "analyzer": "standard" },
+      "version": { "type": "keyword" },
+      "metadata": { "type": "object", "enabled": true }
+    }
+  }
+}
+
